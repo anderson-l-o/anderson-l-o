@@ -22,14 +22,14 @@ Git, Jira, Scrum, testes de software, Tableau e DevExpress
 <a href="https://www.linkedin.com/in/anderson-luiz-de-oliveira" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
 
 
-<p align="center">
+<p align="left">
   <a href="https://www.githubstats.tech"><img width="375" alt="Anderson's GitHub Stats" src="https://www.githubstats.tech/api/card?username=anderson-l-o&theme=tokyo-night-storm&size=default&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1" /></a>
   <img width="386" alt="Linguagens mais usadas" src="https://github-stats-extended.vercel.app/api/top-langs/?username=anderson-l-o&layout=compact&theme=tokyonight&bg_color=24283b&hide_border=true" />
 </p>
 
 ##
 
-<p align="center">
+<p align="left">
   <img height="48" alt="TypeScript, JavaScript, HTML e CSS" src="https://skillicons.dev/icons?i=cs,java,js,ts,react,nodejs,express,git" />  
 </p>
 
