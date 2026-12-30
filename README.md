@@ -33,6 +33,8 @@ Git, Jira, Scrum, testes de software, Tableau e DevExpress
   <img height="48" alt="TypeScript, JavaScript, HTML e CSS" src="https://skillicons.dev/icons?i=cs,java,js,ts,react,nodejs,express,git" />  
 </p>
 
+![Gráfico de atividade](https://github-readme-activity-graph.vercel.app/graph?username=anderson-l-o&theme=tokyo-night&hide_border=true)
+
 <!--
 **anderson-l-o/anderson-l-o** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
